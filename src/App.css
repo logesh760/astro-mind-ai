@@ -1,0 +1,13 @@
+/* App-specific overrides if necessary - handled mostly by index.css */
+.app-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Margin auto to center the glass panel in some views */
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
